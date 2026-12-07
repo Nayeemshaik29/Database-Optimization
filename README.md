@@ -551,6 +551,6 @@ This guide is shared for educational purposes. Feel free to reference it with at
 ## Author
 
 **Shaik Nayeem Basha**, Associate Software Engineer.
-[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/nayeem-shaik29/)
 
 This guide is also published as a post on [nayeem-shaik.vercel.app](https://nayeem-shaik.vercel.app/blog/database-optimization-techniques).
