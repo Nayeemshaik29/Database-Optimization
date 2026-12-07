@@ -1,5 +1,14 @@
 # Database Optimization Explained: 18 Powerful Techniques Every Developer Should Know
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+    <img src=".github/assets/banner-dark.svg" width="100%" alt="Database Optimization: a full table scan and an index lookup race, and the index finishes first.">
+  </picture>
+</p>
+
+
 > A practical, in-depth guide to database performance — written so that both beginners and experienced backend engineers can understand *what* each technique does, *why* it works, and *how* to apply it.
 
 ---
@@ -393,7 +402,7 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    Orders[Orders Table\n\(logical\)] --> P24[Orders_2024]
+    Orders["Orders table (logical)"] --> P24[Orders_2024]
     Orders --> P25[Orders_2025]
     Orders --> P26[Orders_2026]
 ```
@@ -536,3 +545,12 @@ Found an error or want to add a technique? Open an issue or a pull request — c
 ## License
 
 This guide is shared for educational purposes. Feel free to reference it with attribution.
+
+---
+
+## Author
+
+**Shaik Nayeem Basha**, Associate Software Engineer.
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
+
+This guide is also published as a post on [nayeem-shaik.vercel.app](https://nayeem-shaik.vercel.app/blog/database-optimization-techniques).
